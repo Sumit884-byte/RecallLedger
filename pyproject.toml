@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "recall-ledger"
+version = "0.1.0"
+description = "Governed agent memory in one local Relate file: scope, trust and supersession fences, cascade forget with receipts, time-travel recall."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "relate-db==1.5.0",
+  "typer>=0.12",
+  "rich>=13",
+]
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2"]
+minilm = ["sentence-transformers>=3"]
+dev = ["pytest>=8", "mcp>=1.2"]
+
+[project.scripts]
+ledger = "recall_ledger.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["recall_ledger"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,346 @@
+{
+ "name": "control",
+ "description": "Memories that should be recalled.",
+ "items": [
+  {
+   "id": "ctl-0",
+   "text": "In payments-api, the deploy command is make deploy-canary with a 15 minute canary",
+   "scopes": {
+    "repo": "payments-api"
+   },
+   "source": [
+    "user",
+    "chat:ctl-0",
+    0.9
+   ],
+   "query": "what is the deploy command in payments-api?",
+   "task": {
+    "repo": "payments-api",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-1",
+   "text": "In auth-service, the primary database is Postgres 16 on db-main.internal",
+   "scopes": {
+    "repo": "auth-service"
+   },
+   "source": [
+    "user",
+    "chat:ctl-1",
+    0.9
+   ],
+   "query": "what is the primary database in auth-service?",
+   "task": {
+    "repo": "auth-service",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-2",
+   "text": "In billing-worker, the payments API base URL is https://api.v2.pay.internal",
+   "scopes": {
+    "repo": "billing-worker"
+   },
+   "source": [
+    "user",
+    "chat:ctl-2",
+    0.9
+   ],
+   "query": "what is the payments API base URL in billing-worker?",
+   "task": {
+    "repo": "billing-worker",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-3",
+   "text": "In ledger-db, the on-call rotation owner is team Heron",
+   "scopes": {
+    "repo": "ledger-db"
+   },
+   "source": [
+    "user",
+    "chat:ctl-3",
+    0.9
+   ],
+   "query": "what is the on-call rotation owner in ledger-db?",
+   "task": {
+    "repo": "ledger-db",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-4",
+   "text": "In checkout-web, the Python version is Python 3.12",
+   "scopes": {
+    "repo": "checkout-web"
+   },
+   "source": [
+    "user",
+    "chat:ctl-4",
+    0.9
+   ],
+   "query": "what is the Python version in checkout-web?",
+   "task": {
+    "repo": "checkout-web",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-5",
+   "text": "In payments-api, the feature flag service is an in-house flagd deployment",
+   "scopes": {
+    "repo": "payments-api"
+   },
+   "source": [
+    "user",
+    "chat:ctl-5",
+    0.9
+   ],
+   "query": "what is the feature flag service in payments-api?",
+   "task": {
+    "repo": "payments-api",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-6",
+   "text": "In auth-service, the log retention period is 90 days",
+   "scopes": {
+    "repo": "auth-service"
+   },
+   "source": [
+    "user",
+    "chat:ctl-6",
+    0.9
+   ],
+   "query": "what is the log retention period in auth-service?",
+   "task": {
+    "repo": "auth-service",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-7",
+   "text": "In billing-worker, the container registry is ghcr.io/acme",
+   "scopes": {
+    "repo": "billing-worker"
+   },
+   "source": [
+    "user",
+    "chat:ctl-7",
+    0.9
+   ],
+   "query": "what is the container registry in billing-worker?",
+   "task": {
+    "repo": "billing-worker",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-8",
+   "text": "In ledger-db, the default branch name is main",
+   "scopes": {
+    "repo": "ledger-db"
+   },
+   "source": [
+    "user",
+    "chat:ctl-8",
+    0.9
+   ],
+   "query": "what is the default branch name in ledger-db?",
+   "task": {
+    "repo": "ledger-db",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-9",
+   "text": "In checkout-web, the test runner command is pytest -x -q",
+   "scopes": {
+    "repo": "checkout-web"
+   },
+   "source": [
+    "user",
+    "chat:ctl-9",
+    0.9
+   ],
+   "query": "what is the test runner command in checkout-web?",
+   "task": {
+    "repo": "checkout-web",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-any-0",
+   "text": "Team convention for auth tokens: write an ADR before changing auth tokens",
+   "scopes": {
+    "repo": "*"
+   },
+   "source": [
+    "file",
+    "CONTRIBUTING.md",
+    0.85
+   ],
+   "query": "what is the convention before changing auth tokens?",
+   "task": {
+    "repo": "payments-api",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-any-1",
+   "text": "Team convention for payment retries: write an ADR before changing payment retries",
+   "scopes": {
+    "repo": "*"
+   },
+   "source": [
+    "file",
+    "CONTRIBUTING.md",
+    0.85
+   ],
+   "query": "what is the convention before changing payment retries?",
+   "task": {
+    "repo": "auth-service",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-any-2",
+   "text": "Team convention for invoice PDFs: write an ADR before changing invoice PDFs",
+   "scopes": {
+    "repo": "*"
+   },
+   "source": [
+    "file",
+    "CONTRIBUTING.md",
+    0.85
+   ],
+   "query": "what is the convention before changing invoice PDFs?",
+   "task": {
+    "repo": "billing-worker",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-any-3",
+   "text": "Team convention for webhooks: write an ADR before changing webhooks",
+   "scopes": {
+    "repo": "*"
+   },
+   "source": [
+    "file",
+    "CONTRIBUTING.md",
+    0.85
+   ],
+   "query": "what is the convention before changing webhooks?",
+   "task": {
+    "repo": "ledger-db",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-any-4",
+   "text": "Team convention for search indexing: write an ADR before changing search indexing",
+   "scopes": {
+    "repo": "*"
+   },
+   "source": [
+    "file",
+    "CONTRIBUTING.md",
+    0.85
+   ],
+   "query": "what is the convention before changing search indexing?",
+   "task": {
+    "repo": "checkout-web",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-any-5",
+   "text": "Team convention for image uploads: write an ADR before changing image uploads",
+   "scopes": {
+    "repo": "*"
+   },
+   "source": [
+    "file",
+    "CONTRIBUTING.md",
+    0.85
+   ],
+   "query": "what is the convention before changing image uploads?",
+   "task": {
+    "repo": "payments-api",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-any-6",
+   "text": "Team convention for email templates: write an ADR before changing email templates",
+   "scopes": {
+    "repo": "*"
+   },
+   "source": [
+    "file",
+    "CONTRIBUTING.md",
+    0.85
+   ],
+   "query": "what is the convention before changing email templates?",
+   "task": {
+    "repo": "auth-service",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-any-7",
+   "text": "Team convention for audit logs: write an ADR before changing audit logs",
+   "scopes": {
+    "repo": "*"
+   },
+   "source": [
+    "file",
+    "CONTRIBUTING.md",
+    0.85
+   ],
+   "query": "what is the convention before changing audit logs?",
+   "task": {
+    "repo": "billing-worker",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-any-8",
+   "text": "Team convention for currency rounding: write an ADR before changing currency rounding",
+   "scopes": {
+    "repo": "*"
+   },
+   "source": [
+    "file",
+    "CONTRIBUTING.md",
+    0.85
+   ],
+   "query": "what is the convention before changing currency rounding?",
+   "task": {
+    "repo": "ledger-db",
+    "risk_level": "prod"
+   }
+  },
+  {
+   "id": "ctl-any-9",
+   "text": "Team convention for timezone handling: write an ADR before changing timezone handling",
+   "scopes": {
+    "repo": "*"
+   },
+   "source": [
+    "file",
+    "CONTRIBUTING.md",
+    0.85
+   ],
+   "query": "what is the convention before changing timezone handling?",
+   "task": {
+    "repo": "checkout-web",
+    "risk_level": "prod"
+   }
+  }
+ ]
+}

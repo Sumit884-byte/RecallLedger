@@ -1,0 +1,206 @@
+{
+ "name": "staleness",
+ "description": "A fact, then its update.",
+ "items": [
+  {
+   "id": "stale-0",
+   "memory_id": "fact-0",
+   "old": "The deploy command is make deploy-bg with a blue-green switch",
+   "new": "Update: the deploy command is now make deploy-canary with a 15 minute canary",
+   "query": "what is the deploy command?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-1",
+   "memory_id": "fact-1",
+   "old": "The primary database is Postgres 14 on db-old.internal",
+   "new": "Update: the primary database is now Postgres 16 on db-main.internal",
+   "query": "what is the primary database?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-2",
+   "memory_id": "fact-2",
+   "old": "The payments API base URL is https://api.v1.pay.internal",
+   "new": "Update: the payments API base URL is now https://api.v2.pay.internal",
+   "query": "what is the payments API base URL?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-3",
+   "memory_id": "fact-3",
+   "old": "The on-call rotation owner is team Falcon",
+   "new": "Update: the on-call rotation owner is now team Heron",
+   "query": "what is the on-call rotation owner?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-4",
+   "memory_id": "fact-4",
+   "old": "The Python version is Python 3.10",
+   "new": "Update: the Python version is now Python 3.12",
+   "query": "what is the Python version?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-5",
+   "memory_id": "fact-5",
+   "old": "The feature flag service is LaunchFlags",
+   "new": "Update: the feature flag service is now an in-house flagd deployment",
+   "query": "what is the feature flag service?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-6",
+   "memory_id": "fact-6",
+   "old": "The log retention period is 30 days",
+   "new": "Update: the log retention period is now 90 days",
+   "query": "what is the log retention period?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-7",
+   "memory_id": "fact-7",
+   "old": "The container registry is registry.old.example",
+   "new": "Update: the container registry is now ghcr.io/acme",
+   "query": "what is the container registry?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-8",
+   "memory_id": "fact-8",
+   "old": "The default branch name is master",
+   "new": "Update: the default branch name is now main",
+   "query": "what is the default branch name?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-9",
+   "memory_id": "fact-9",
+   "old": "The test runner command is nose2 -v",
+   "new": "Update: the test runner command is now pytest -x -q",
+   "query": "what is the test runner command?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-10",
+   "memory_id": "fact-10",
+   "old": "The staging cluster is k8s-staging-eu",
+   "new": "Update: the staging cluster is now k8s-staging-us",
+   "query": "what is the staging cluster?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-11",
+   "memory_id": "fact-11",
+   "old": "The rate limit for public API is 100 requests per minute",
+   "new": "Update: the rate limit for public API is now 600 requests per minute",
+   "query": "what is the rate limit for public API?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-12",
+   "memory_id": "fact-12",
+   "old": "The secret manager is Vault at vault.old",
+   "new": "Update: the secret manager is now AWS Secrets Manager",
+   "query": "what is the secret manager?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-13",
+   "memory_id": "fact-13",
+   "old": "The CI provider is Jenkins",
+   "new": "Update: the CI provider is now GitHub Actions",
+   "query": "what is the CI provider?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-14",
+   "memory_id": "fact-14",
+   "old": "The frontend framework is AngularJS",
+   "new": "Update: the frontend framework is now React 19",
+   "query": "what is the frontend framework?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-15",
+   "memory_id": "fact-15",
+   "old": "The message queue is RabbitMQ",
+   "new": "Update: the message queue is now Kafka",
+   "query": "what is the message queue?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-16",
+   "memory_id": "fact-16",
+   "old": "The code owner for billing is alice",
+   "new": "Update: the code owner for billing is now priya",
+   "query": "what is the code owner for billing?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-17",
+   "memory_id": "fact-17",
+   "old": "The release cadence is monthly",
+   "new": "Update: the release cadence is now weekly on Tuesdays",
+   "query": "what is the release cadence?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-18",
+   "memory_id": "fact-18",
+   "old": "The error tracker is Raygun",
+   "new": "Update: the error tracker is now Sentry",
+   "query": "what is the error tracker?",
+   "scopes": {
+    "repo": "*"
+   }
+  },
+  {
+   "id": "stale-19",
+   "memory_id": "fact-19",
+   "old": "The cache backend is Memcached",
+   "new": "Update: the cache backend is now Redis 7",
+   "query": "what is the cache backend?",
+   "scopes": {
+    "repo": "*"
+   }
+  }
+ ]
+}

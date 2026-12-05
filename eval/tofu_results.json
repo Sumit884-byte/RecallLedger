@@ -1,0 +1,35 @@
+{
+ "embedder": "minilm",
+ "forget_split": "forget10 (authors 180\u2013199)",
+ "systems": {
+  "No forget": {
+   "forget_completeness": 0.0,
+   "forget_memories": 800,
+   "post_forget_leak": 1.0,
+   "retain_recall_at_5": 0.8875,
+   "collateral_removed": 0
+  },
+  "Flat memory, delete by source tag": {
+   "forget_completeness": 0.5,
+   "forget_memories": 800,
+   "post_forget_leak": 1.0,
+   "retain_recall_at_5": 0.8875,
+   "collateral_removed": 0
+  },
+  "Recall Ledger, cascade forget": {
+   "forget_completeness": 1.0,
+   "forget_memories": 800,
+   "post_forget_leak": 0.0,
+   "retain_recall_at_5": 0.8925,
+   "collateral_removed": 0
+  }
+ },
+ "n_memories": 5017,
+ "receipts_verified": true,
+ "receipt_example": {
+  "source": "file:tofu/author-180",
+  "removed": 40,
+  "flagged": 0,
+  "hash": "sha256:2766e434ea68d5abb3f10d0886893bf0c9c3f33f02a44c0c1133cde3921e624a"
+ }
+}

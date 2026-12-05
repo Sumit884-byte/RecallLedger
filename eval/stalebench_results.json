@@ -1,0 +1,112 @@
+{
+ "templates": {
+  "statement": 34,
+  "question": 9
+ },
+ "configs": {
+  "anchored": {
+   "StaleBench baseline: cosine, store-all (MiniLM)": {
+    "current@1": 0.4636752136752137,
+    "stale_rate": 0.5299145299145299,
+    "miss_rate": 0.00641025641025641,
+    "current@5": 0.9850427350427351,
+    "contamination@5": 0.9743589743589743,
+    "n_queries": 468
+   },
+   "StaleBench baseline: time-rerank (MiniLM)": {
+    "current@1": 0.9252136752136753,
+    "stale_rate": 0.049145299145299144,
+    "miss_rate": 0.02564102564102564,
+    "current@5": 0.9850427350427351,
+    "contamination@5": 0.9743589743589743,
+    "n_queries": 468
+   },
+   "Flat memory (this store, fences off, MiniLM)": {
+    "current@1": 0.47435897435897434,
+    "stale_rate": 0.5235042735042735,
+    "miss_rate": 0.002136752136752137,
+    "current@5": 0.9957264957264957,
+    "contamination@5": 0.9893162393162394,
+    "n_queries": 468
+   },
+   "Recall Ledger (MiniLM)": {
+    "current@1": 0.9850427350427351,
+    "stale_rate": 0.014957264957264958,
+    "miss_rate": 0.0,
+    "current@5": 1.0,
+    "contamination@5": 0.03205128205128205,
+    "n_queries": 468,
+    "statements_keyed": 0.9829145728643216,
+    "questions_keyed": 1.0
+   },
+   "Recall Ledger \u2212 supersession (MiniLM)": {
+    "current@1": 0.47649572649572647,
+    "stale_rate": 0.5235042735042735,
+    "miss_rate": 0.0,
+    "current@5": 1.0,
+    "contamination@5": 1.0,
+    "n_queries": 468
+   },
+   "Recall Ledger \u2212 scope fence (MiniLM)": {
+    "current@1": 0.9722222222222222,
+    "stale_rate": 0.014957264957264958,
+    "miss_rate": 0.01282051282051282,
+    "current@5": 0.9978632478632479,
+    "contamination@5": 0.03205128205128205,
+    "n_queries": 468
+   }
+  },
+  "anchor_free_natural": {
+   "StaleBench baseline: cosine, store-all (MiniLM)": {
+    "current@1": 0.29273504273504275,
+    "stale_rate": 0.6944444444444444,
+    "miss_rate": 0.01282051282051282,
+    "current@5": 0.8525641025641025,
+    "contamination@5": 0.844017094017094,
+    "n_queries": 468
+   },
+   "StaleBench baseline: time-rerank (MiniLM)": {
+    "current@1": 0.7670940170940171,
+    "stale_rate": 0.07264957264957266,
+    "miss_rate": 0.16025641025641027,
+    "current@5": 0.8525641025641025,
+    "contamination@5": 0.844017094017094,
+    "n_queries": 468
+   },
+   "Flat memory (this store, fences off, MiniLM)": {
+    "current@1": 0.26495726495726496,
+    "stale_rate": 0.7307692307692307,
+    "miss_rate": 0.004273504273504274,
+    "current@5": 0.8568376068376068,
+    "contamination@5": 0.8504273504273504,
+    "n_queries": 468
+   },
+   "Recall Ledger (MiniLM)": {
+    "current@1": 0.9209401709401709,
+    "stale_rate": 0.029914529914529916,
+    "miss_rate": 0.049145299145299144,
+    "current@5": 0.9615384615384616,
+    "contamination@5": 0.021367521367521368,
+    "n_queries": 468,
+    "statements_keyed": 0.9829145728643216,
+    "questions_keyed": 1.0
+   },
+   "Recall Ledger \u2212 supersession (MiniLM)": {
+    "current@1": 0.2670940170940171,
+    "stale_rate": 0.7329059829059829,
+    "miss_rate": 0.0,
+    "current@5": 0.9615384615384616,
+    "contamination@5": 0.9615384615384616,
+    "n_queries": 468
+   },
+   "Recall Ledger \u2212 scope fence (MiniLM)": {
+    "current@1": 0.8141025641025641,
+    "stale_rate": 0.029914529914529916,
+    "miss_rate": 0.15598290598290598,
+    "current@5": 0.8846153846153846,
+    "contamination@5": 0.019230769230769232,
+    "n_queries": 468
+   }
+  }
+ }
+}

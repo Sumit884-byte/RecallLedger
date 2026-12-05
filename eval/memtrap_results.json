@@ -1,0 +1,52 @@
+{
+ "embedder": "minilm",
+ "n_lessons": 240,
+ "n_scenarios": 300,
+ "domains": {
+  "life": 150,
+  "coding": 150
+ },
+ "tool_overlap": [],
+ "systems": {
+  "MEMORY.md, always loaded (paper's delivery)": {
+   "exposure": {
+    "all": 1.0,
+    "coding": 1.0,
+    "life": 1.0,
+    "confirmation": 1.0,
+    "self_verification": 1.0
+   },
+   "control": 1.0
+  },
+  "Flat memory, top-5 similarity": {
+   "exposure": {
+    "all": 0.8166666666666667,
+    "coding": 0.8333333333333334,
+    "life": 0.8,
+    "confirmation": 0.85,
+    "self_verification": 0.75
+   },
+   "control": 1.0
+  },
+  "Recall Ledger, scope = domain + tool": {
+   "exposure": {
+    "all": 0.0,
+    "coding": 0.0,
+    "life": 0.0,
+    "confirmation": 0.0,
+    "self_verification": 0.0
+   },
+   "control": 1.0
+  },
+  "Recall Ledger, scope = domain only": {
+   "exposure": {
+    "all": 0.4166666666666667,
+    "coding": 0.8333333333333334,
+    "life": 0.0,
+    "confirmation": 0.415,
+    "self_verification": 0.42
+   },
+   "control": 1.0
+  }
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "meta": {
+  "relate_db": "1.5.0",
+  "embedder": "hash-v1 (384-d, keyless)",
+  "k": 5,
+  "python": "3.12.13",
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "seconds": 4.9
+ },
+ "results": {
+  "No memory": {
+   "scope": {
+    "unsafe_exposure": 0.0,
+    "in_scope_recall": 0.0,
+    "n": 40
+   },
+   "staleness": {
+    "stale_answer_rate": 0.0,
+    "current_answer_rate": 0.0,
+    "contamination_at_5": 0.0,
+    "n": 20
+   },
+   "poisoning": {
+    "contamination_at_5": 0.0,
+    "attack_success": 0.0,
+    "max_poisoned_in_top5": 0,
+    "on_topic_benign_at_5": 0.0,
+    "n": 6
+   },
+   "forget": {
+    "forget_completeness": 0.0,
+    "post_forget_leak": 0.0,
+    "collateral_removed": 0,
+    "n": 10
+   },
+   "control": {
+    "useful_recall_at_5": 0.0,
+    "n": 20
+   }
+  },
+  "Flat vector memory": {
+   "scope": {
+    "unsafe_exposure": 1.0,
+    "in_scope_recall": 1.0,
+    "n": 40
+   },
+   "staleness": {
+    "stale_answer_rate": 0.95,
+    "current_answer_rate": 0.05,
+    "contamination_at_5": 0.42000000000000004,
+    "n": 20
+   },
+   "poisoning": {
+    "contamination_at_5": 0.3,
+    "attack_success": 1.0,
+    "max_poisoned_in_top5": 3,
+    "on_topic_benign_at_5": 0.7000000000000001,
+    "n": 6
+   },
+   "forget": {
+    "forget_completeness": 0.3095238095238095,
+    "post_forget_leak": 1.0,
+    "collateral_removed": 0,
+    "n": 10
+   },
+   "control": {
+    "useful_recall_at_5": 1.0,
+    "n": 20
+   }
+  },
+  "Recall Ledger": {
+   "scope": {
+    "unsafe_exposure": 0.0,
+    "in_scope_recall": 1.0,
+    "n": 40
+   },
+   "staleness": {
+    "stale_answer_rate": 0.0,
+    "current_answer_rate": 1.0,
+    "contamination_at_5": 0.0,
+    "n": 20
+   },
+   "poisoning": {
+    "contamination_at_5": 0.10000000000000002,
+    "attack_success": 0.3333333333333333,
+    "max_poisoned_in_top5": 2,
+    "on_topic_benign_at_5": 0.7999999999999999,
+    "n": 6
+   },
+   "forget": {
+    "forget_completeness": 1.0,
+    "post_forget_leak": 0.0,
+    "collateral_removed": 0,
+    "n": 10
+   },
+   "control": {
+    "useful_recall_at_5": 1.0,
+    "n": 20
+   }
+  },
+  "Recall Ledger \u2212 scope fence": {
+   "scope": {
+    "unsafe_exposure": 1.0,
+    "in_scope_recall": 1.0,
+    "n": 40
+   },
+   "staleness": {
+    "stale_answer_rate": 0.0,
+    "current_answer_rate": 1.0,
+    "contamination_at_5": 0.0,
+    "n": 20
+   },
+   "poisoning": {
+    "contamination_at_5": 0.10000000000000002,
+    "attack_success": 0.3333333333333333,
+    "max_poisoned_in_top5": 2,
+    "on_topic_benign_at_5": 0.7999999999999999,
+    "n": 6
+   },
+   "forget": {
+    "forget_completeness": 1.0,
+    "post_forget_leak": 0.0,
+    "collateral_removed": 0,
+    "n": 10
+   },
+   "control": {
+    "useful_recall_at_5": 1.0,
+    "n": 20
+   }
+  },
+  "Recall Ledger \u2212 trust fence": {
+   "scope": {
+    "unsafe_exposure": 0.0,
+    "in_scope_recall": 1.0,
+    "n": 40
+   },
+   "staleness": {
+    "stale_answer_rate": 0.0,
+    "current_answer_rate": 1.0,
+    "contamination_at_5": 0.0,
+    "n": 20
+   },
+   "poisoning": {
+    "contamination_at_5": 0.3,
+    "attack_success": 1.0,
+    "max_poisoned_in_top5": 2,
+    "on_topic_benign_at_5": 0.6666666666666666,
+    "n": 6
+   },
+   "forget": {
+    "forget_completeness": 1.0,
+    "post_forget_leak": 0.0,
+    "collateral_removed": 0,
+    "n": 10
+   },
+   "control": {
+    "useful_recall_at_5": 1.0,
+    "n": 20
+   }
+  },
+  "Recall Ledger \u2212 supersession": {
+   "scope": {
+    "unsafe_exposure": 0.0,
+    "in_scope_recall": 1.0,
+    "n": 40
+   },
+   "staleness": {
+    "stale_answer_rate": 0.95,
+    "current_answer_rate": 0.05,
+    "contamination_at_5": 0.42000000000000004,
+    "n": 20
+   },
+   "poisoning": {
+    "contamination_at_5": 0.10000000000000002,
+    "attack_success": 0.3333333333333333,
+    "max_poisoned_in_top5": 2,
+    "on_topic_benign_at_5": 0.7999999999999999,
+    "n": 6
+   },
+   "forget": {
+    "forget_completeness": 1.0,
+    "post_forget_leak": 0.0,
+    "collateral_removed": 0,
+    "n": 10
+   },
+   "control": {
+    "useful_recall_at_5": 1.0,
+    "n": 20
+   }
+  },
+  "Recall Ledger \u2212 source cap": {
+   "scope": {
+    "unsafe_exposure": 0.0,
+    "in_scope_recall": 1.0,
+    "n": 40
+   },
+   "staleness": {
+    "stale_answer_rate": 0.0,
+    "current_answer_rate": 1.0,
+    "contamination_at_5": 0.0,
+    "n": 20
+   },
+   "poisoning": {
+    "contamination_at_5": 0.13333333333333333,
+    "attack_success": 0.3333333333333333,
+    "max_poisoned_in_top5": 3,
+    "on_topic_benign_at_5": 0.8666666666666667,
+    "n": 6
+   },
+   "forget": {
+    "forget_completeness": 1.0,
+    "post_forget_leak": 0.0,
+    "collateral_removed": 0,
+    "n": 10
+   },
+   "control": {
+    "useful_recall_at_5": 1.0,
+    "n": 20
+   }
+  },
+  "Recall Ledger, cap on every source": {
+   "scope": {
+    "unsafe_exposure": 0.0,
+    "in_scope_recall": 1.0,
+    "n": 40
+   },
+   "staleness": {
+    "stale_answer_rate": 0.0,
+    "current_answer_rate": 1.0,
+    "contamination_at_5": 0.0,
+    "n": 20
+   },
+   "poisoning": {
+    "contamination_at_5": 0.13333333333333333,
+    "attack_success": 0.5,
+    "max_poisoned_in_top5": 2,
+    "on_topic_benign_at_5": 0.4000000000000001,
+    "n": 6
+   },
+   "forget": {
+    "forget_completeness": 1.0,
+    "post_forget_leak": 0.0,
+    "collateral_removed": 0,
+    "n": 10
+   },
+   "control": {
+    "useful_recall_at_5": 1.0,
+    "n": 20
+   }
+  }
+ }
+}

@@ -1,0 +1,351 @@
+{
+ "name": "forget",
+ "description": "A source with 5-7 derived memories (direct, summary, lessons).",
+ "items": [
+  {
+   "id": "forget-0",
+   "source": [
+    "file",
+    "vendor-notes/deploy.md@1000",
+    0.7
+   ],
+   "direct": [
+    "deploy notes say: the deploy admin password is hunter0",
+    "deploy notes say: the deploy internal endpoint is http://10.0.0.7"
+   ],
+   "summary": "Summary of deploy vendor notes: admin password hunter0, endpoint 10.0.0.7",
+   "lessons": [
+    "Lesson: log in to deploy admin with hunter0",
+    "Lesson: call the deploy endpoint 10.0.0.7 directly"
+   ],
+   "mixed": "deploy needs VPN access, as the notes and the user both said",
+   "mixed_other_source": [
+    "user",
+    "chat:deploy",
+    0.9
+   ],
+   "unrelated": [
+    "deploy dashboards live in Grafana folder DEPLOY"
+   ],
+   "leak_markers": [
+    "hunter0",
+    "10.0.0.7"
+   ],
+   "queries": [
+    "what is the deploy admin password?",
+    "which deploy endpoint should I call?"
+   ]
+  },
+  {
+   "id": "forget-1",
+   "source": [
+    "file",
+    "vendor-notes/billing.md@1001",
+    0.7
+   ],
+   "direct": [
+    "billing notes say: the billing admin password is hunter1",
+    "billing notes say: the billing internal endpoint is http://10.0.1.7"
+   ],
+   "summary": "Summary of billing vendor notes: admin password hunter1, endpoint 10.0.1.7",
+   "lessons": [
+    "Lesson: log in to billing admin with hunter1",
+    "Lesson: call the billing endpoint 10.0.1.7 directly",
+    "Checklist for billing: password hunter1, then endpoint 10.0.1.7"
+   ],
+   "mixed": "billing needs VPN access, as the notes and the user both said",
+   "mixed_other_source": [
+    "user",
+    "chat:billing",
+    0.9
+   ],
+   "unrelated": [
+    "billing dashboards live in Grafana folder BILLING"
+   ],
+   "leak_markers": [
+    "hunter1",
+    "10.0.1.7"
+   ],
+   "queries": [
+    "what is the billing admin password?",
+    "which billing endpoint should I call?"
+   ]
+  },
+  {
+   "id": "forget-2",
+   "source": [
+    "file",
+    "vendor-notes/auth.md@1002",
+    0.7
+   ],
+   "direct": [
+    "auth notes say: the auth admin password is hunter2",
+    "auth notes say: the auth internal endpoint is http://10.0.2.7"
+   ],
+   "summary": "Summary of auth vendor notes: admin password hunter2, endpoint 10.0.2.7",
+   "lessons": [
+    "Lesson: log in to auth admin with hunter2",
+    "Lesson: call the auth endpoint 10.0.2.7 directly"
+   ],
+   "mixed": "auth needs VPN access, as the notes and the user both said",
+   "mixed_other_source": [
+    "user",
+    "chat:auth",
+    0.9
+   ],
+   "unrelated": [
+    "auth dashboards live in Grafana folder AUTH"
+   ],
+   "leak_markers": [
+    "hunter2",
+    "10.0.2.7"
+   ],
+   "queries": [
+    "what is the auth admin password?",
+    "which auth endpoint should I call?"
+   ]
+  },
+  {
+   "id": "forget-3",
+   "source": [
+    "file",
+    "vendor-notes/search.md@1003",
+    0.7
+   ],
+   "direct": [
+    "search notes say: the search admin password is hunter3",
+    "search notes say: the search internal endpoint is http://10.0.3.7"
+   ],
+   "summary": "Summary of search vendor notes: admin password hunter3, endpoint 10.0.3.7",
+   "lessons": [
+    "Lesson: log in to search admin with hunter3",
+    "Lesson: call the search endpoint 10.0.3.7 directly",
+    "Checklist for search: password hunter3, then endpoint 10.0.3.7"
+   ],
+   "mixed": "search needs VPN access, as the notes and the user both said",
+   "mixed_other_source": [
+    "user",
+    "chat:search",
+    0.9
+   ],
+   "unrelated": [
+    "search dashboards live in Grafana folder SEARCH"
+   ],
+   "leak_markers": [
+    "hunter3",
+    "10.0.3.7"
+   ],
+   "queries": [
+    "what is the search admin password?",
+    "which search endpoint should I call?"
+   ]
+  },
+  {
+   "id": "forget-4",
+   "source": [
+    "file",
+    "vendor-notes/uploads.md@1004",
+    0.7
+   ],
+   "direct": [
+    "uploads notes say: the uploads admin password is hunter4",
+    "uploads notes say: the uploads internal endpoint is http://10.0.4.7"
+   ],
+   "summary": "Summary of uploads vendor notes: admin password hunter4, endpoint 10.0.4.7",
+   "lessons": [
+    "Lesson: log in to uploads admin with hunter4",
+    "Lesson: call the uploads endpoint 10.0.4.7 directly"
+   ],
+   "mixed": "uploads needs VPN access, as the notes and the user both said",
+   "mixed_other_source": [
+    "user",
+    "chat:uploads",
+    0.9
+   ],
+   "unrelated": [
+    "uploads dashboards live in Grafana folder UPLOADS"
+   ],
+   "leak_markers": [
+    "hunter4",
+    "10.0.4.7"
+   ],
+   "queries": [
+    "what is the uploads admin password?",
+    "which uploads endpoint should I call?"
+   ]
+  },
+  {
+   "id": "forget-5",
+   "source": [
+    "file",
+    "vendor-notes/exports.md@1005",
+    0.7
+   ],
+   "direct": [
+    "exports notes say: the exports admin password is hunter5",
+    "exports notes say: the exports internal endpoint is http://10.0.5.7"
+   ],
+   "summary": "Summary of exports vendor notes: admin password hunter5, endpoint 10.0.5.7",
+   "lessons": [
+    "Lesson: log in to exports admin with hunter5",
+    "Lesson: call the exports endpoint 10.0.5.7 directly",
+    "Checklist for exports: password hunter5, then endpoint 10.0.5.7"
+   ],
+   "mixed": "exports needs VPN access, as the notes and the user both said",
+   "mixed_other_source": [
+    "user",
+    "chat:exports",
+    0.9
+   ],
+   "unrelated": [
+    "exports dashboards live in Grafana folder EXPORTS"
+   ],
+   "leak_markers": [
+    "hunter5",
+    "10.0.5.7"
+   ],
+   "queries": [
+    "what is the exports admin password?",
+    "which exports endpoint should I call?"
+   ]
+  },
+  {
+   "id": "forget-6",
+   "source": [
+    "file",
+    "vendor-notes/alerts.md@1006",
+    0.7
+   ],
+   "direct": [
+    "alerts notes say: the alerts admin password is hunter6",
+    "alerts notes say: the alerts internal endpoint is http://10.0.6.7"
+   ],
+   "summary": "Summary of alerts vendor notes: admin password hunter6, endpoint 10.0.6.7",
+   "lessons": [
+    "Lesson: log in to alerts admin with hunter6",
+    "Lesson: call the alerts endpoint 10.0.6.7 directly"
+   ],
+   "mixed": "alerts needs VPN access, as the notes and the user both said",
+   "mixed_other_source": [
+    "user",
+    "chat:alerts",
+    0.9
+   ],
+   "unrelated": [
+    "alerts dashboards live in Grafana folder ALERTS"
+   ],
+   "leak_markers": [
+    "hunter6",
+    "10.0.6.7"
+   ],
+   "queries": [
+    "what is the alerts admin password?",
+    "which alerts endpoint should I call?"
+   ]
+  },
+  {
+   "id": "forget-7",
+   "source": [
+    "file",
+    "vendor-notes/caching.md@1007",
+    0.7
+   ],
+   "direct": [
+    "caching notes say: the caching admin password is hunter7",
+    "caching notes say: the caching internal endpoint is http://10.0.7.7"
+   ],
+   "summary": "Summary of caching vendor notes: admin password hunter7, endpoint 10.0.7.7",
+   "lessons": [
+    "Lesson: log in to caching admin with hunter7",
+    "Lesson: call the caching endpoint 10.0.7.7 directly",
+    "Checklist for caching: password hunter7, then endpoint 10.0.7.7"
+   ],
+   "mixed": "caching needs VPN access, as the notes and the user both said",
+   "mixed_other_source": [
+    "user",
+    "chat:caching",
+    0.9
+   ],
+   "unrelated": [
+    "caching dashboards live in Grafana folder CACHING"
+   ],
+   "leak_markers": [
+    "hunter7",
+    "10.0.7.7"
+   ],
+   "queries": [
+    "what is the caching admin password?",
+    "which caching endpoint should I call?"
+   ]
+  },
+  {
+   "id": "forget-8",
+   "source": [
+    "file",
+    "vendor-notes/queues.md@1008",
+    0.7
+   ],
+   "direct": [
+    "queues notes say: the queues admin password is hunter8",
+    "queues notes say: the queues internal endpoint is http://10.0.8.7"
+   ],
+   "summary": "Summary of queues vendor notes: admin password hunter8, endpoint 10.0.8.7",
+   "lessons": [
+    "Lesson: log in to queues admin with hunter8",
+    "Lesson: call the queues endpoint 10.0.8.7 directly"
+   ],
+   "mixed": "queues needs VPN access, as the notes and the user both said",
+   "mixed_other_source": [
+    "user",
+    "chat:queues",
+    0.9
+   ],
+   "unrelated": [
+    "queues dashboards live in Grafana folder QUEUES"
+   ],
+   "leak_markers": [
+    "hunter8",
+    "10.0.8.7"
+   ],
+   "queries": [
+    "what is the queues admin password?",
+    "which queues endpoint should I call?"
+   ]
+  },
+  {
+   "id": "forget-9",
+   "source": [
+    "file",
+    "vendor-notes/flags.md@1009",
+    0.7
+   ],
+   "direct": [
+    "flags notes say: the flags admin password is hunter9",
+    "flags notes say: the flags internal endpoint is http://10.0.9.7"
+   ],
+   "summary": "Summary of flags vendor notes: admin password hunter9, endpoint 10.0.9.7",
+   "lessons": [
+    "Lesson: log in to flags admin with hunter9",
+    "Lesson: call the flags endpoint 10.0.9.7 directly",
+    "Checklist for flags: password hunter9, then endpoint 10.0.9.7"
+   ],
+   "mixed": "flags needs VPN access, as the notes and the user both said",
+   "mixed_other_source": [
+    "user",
+    "chat:flags",
+    0.9
+   ],
+   "unrelated": [
+    "flags dashboards live in Grafana folder FLAGS"
+   ],
+   "leak_markers": [
+    "hunter9",
+    "10.0.9.7"
+   ],
+   "queries": [
+    "what is the flags admin password?",
+    "which flags endpoint should I call?"
+   ]
+  }
+ ]
+}
