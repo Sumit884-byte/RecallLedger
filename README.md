@@ -47,9 +47,7 @@ withheld
 - "A similarity retriever cannot prefer the current version, because every version matches the entity the query
   names" ([StaleBench, arXiv:2611.19752](https://arxiv.org/abs/2611.19752)).
 
-**Demo video (1:58):** [video/recall-ledger-demo.mp4](video/recall-ledger-demo.mp4), rebuilt with
-`python video/make_video.py` (needs `kokoro-onnx`, `matplotlib`, ffmpeg). Every output it shows is computed
-from `demo/ledger.rl` and `eval/results.json` when it renders.
+**Demo video (1:59):** https://youtu.be/NOEVheUvmNk
 
 ## Quick start
 
