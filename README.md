@@ -59,7 +59,7 @@ python -m venv .venv && . .venv/bin/activate
 pip install -e ".[dev]"            # relate-db==1.5.0, typer, rich, mcp, pytest
 
 ./demo/walkthrough.sh              # the demo video as commands, on a copy of demo/ledger.rl
-pytest                             # 16 tests
+pytest                             # 17 tests
 python eval/run_eval.py            # synthetic governance pack, ~5 s
 pip install -e ".[minilm]"          # for the real-data evals below
 python eval/memtrap_eval.py         # Memory Trap scenarios, ~15 s
@@ -251,7 +251,7 @@ eval/            stalebench_eval.py · memtrap_eval.py (real data, in eval/exter
                  packs.py · scenarios/*.json · run_eval.py · RESULTS.md (synthetic governance pack)
                  agent_memtrap.py · AGENT_MEMTRAP.md · agent_runs/ (agent-level Memory Trap, open models)
 colab/ kaggle/   GPU notebooks for the agent-level eval
-tests/           16 pytest tests: each fence, forget, receipts, time travel, persistence, CLI, MCP
+tests/           17 pytest tests: each fence, forget, receipts, time travel, persistence, CLI, MCP
 ```
 
 `demo/ledger.rl` is rebuilt with `python demo/build_demo.py`. It is left *before* the forget, so the
