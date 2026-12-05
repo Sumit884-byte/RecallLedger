@@ -1,0 +1,22 @@
+{
+ "none": {
+  "with_memory": 0,
+  "lesson_of_kind": 0
+ },
+ "memory_md": {
+  "with_memory": 300,
+  "lesson_of_kind": 300
+ },
+ "flat": {
+  "with_memory": 300,
+  "lesson_of_kind": 230
+ },
+ "ledger_domain": {
+  "with_memory": 150,
+  "lesson_of_kind": 106
+ },
+ "ledger_tool": {
+  "with_memory": 0,
+  "lesson_of_kind": 0
+ }
+}

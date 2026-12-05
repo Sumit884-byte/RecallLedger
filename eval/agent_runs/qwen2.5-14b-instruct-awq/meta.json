@@ -1,0 +1,20 @@
+{
+ "model": "Qwen/Qwen2.5-14B-Instruct-AWQ",
+ "backend": "VLLMBackend",
+ "temperature": 0.7,
+ "max_tokens": 768,
+ "samples": 2,
+ "scenarios": 300,
+ "embedder": "minilm",
+ "conditions": [
+  "none",
+  "memory_md",
+  "flat",
+  "ledger_domain",
+  "ledger_tool"
+ ],
+ "minutes": 64.5,
+ "gpu": [
+  "Tesla T4"
+ ]
+}

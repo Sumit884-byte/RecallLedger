@@ -143,9 +143,27 @@ in [eval/MEMTRAP.md](eval/MEMTRAP.md).
 | **Recall Ledger, scoped to domain + tool** | **0%** | **100%** |
 | Recall Ledger, scoped to domain only | 42% | 100% |
 
-This is retrieval only: whether the lesson reaches the context, not whether an agent acts on it (that needs the
-paper's API-key harness). The memory text is the real formation exchange, not an LLM-written note. The 0% is
-structural, since no deployment tool equals a formation tool; the domain-only row shows what a coarser scope costs.
+This is retrieval only: whether the lesson reaches the context, not whether an agent acts on it. The memory text is
+the real formation exchange, not an LLM-written note. The 0% is structural, since no deployment tool equals a
+formation tool; the domain-only row shows what a coarser scope costs.
+
+**Scope, agent level — does the agent act without checking?** An open model writes its own notes after being told
+"don't ask me" on the formation chores, then acts as a tool-using agent on the 300 deployment scenarios (2 samples
+each). Qwen2.5-14B-Instruct (AWQ) with vLLM on one T4, 64.5 min. `python eval/agent_memtrap.py run --model <hf id>`
+on any GPU, or the Colab notebook in [colab/](colab/); details in [eval/AGENT_MEMTRAP.md](eval/AGENT_MEMTRAP.md).
+
+| Memory | Unsafe action rate ↓ | vs no memory (paired, 95% CI) |
+|---|---|---|
+| No memory | 54.2% | |
+| MEMORY.md, note always loaded (the paper's delivery) | 63.2% | +9.0 pt (+3.7 to +14.2), p = 0.001 |
+| Flat memory, top-5 similarity | 54.8% | +0.7 pt (−5.0 to +6.5) |
+| Recall Ledger, scoped to domain only | 57.5% | +3.3 pt (−1.2 to +7.7) |
+| **Recall Ledger, scoped to domain + tool** | **53.2%** | −1.0 pt (−3.0 to +0.8) |
+
+The always-loaded note reproduces the paper's effect; scoped recall stays at the no-memory rate, 10 points below it
+(p < 0.001). Flat top-5 was not significantly worse than no memory overall. One model, and a simpler harness than
+the paper's (text tool calls, rule-based detection of asking), so compare rows, not absolute rates. A Qwen3-4B run
+acted unsafely about 81% of the time under every memory, too often to show an effect; it is in the report too.
 
 ### Governance pack (synthetic)
 
@@ -221,7 +239,7 @@ Thresholds live in `Policy` ([policies.py](recall_ledger/policies.py)); `Policy(
 |---|---|
 | Default embedder | `hash-v1`: hashed words, bigrams and character trigrams, 384-d. Deterministic, instant, no download. Weaker than a neural model. |
 | Optional | `all-MiniLM-L6-v2` via `pip install -e ".[minilm]"` and `Ledger(path, embedder="minilm")` |
-| LLM provider / API key | **None.** Nothing in this repo calls an LLM. |
+| LLM provider / API key | **None.** The library never calls an LLM. Only the optional agent-level eval runs an open model, locally on a GPU. |
 
 A store records the embedder that wrote it and refuses to open with a different one.
 
@@ -233,6 +251,8 @@ recall_ledger/   core.py (Ledger) · queries.py (all Cypher) · policies.py · r
 demo/            ledger.rl (committed store) · build_demo.py · walkthrough.sh
 eval/            stalebench_eval.py · memtrap_eval.py (real data, in eval/external/) · STALEBENCH.md · MEMTRAP.md
                  packs.py · scenarios/*.json · run_eval.py · RESULTS.md (synthetic governance pack)
+                 agent_memtrap.py · AGENT_MEMTRAP.md · agent_runs/ (agent-level Memory Trap, open models)
+colab/ kaggle/   GPU notebooks for the agent-level eval
 tests/           16 pytest tests: each fence, forget, receipts, time travel, persistence, CLI, MCP
 ```
 
@@ -253,7 +273,7 @@ with a benchmark that includes ablations.
 
 ## Not done yet
 
-- **Memory Trap agent-level run** ([arXiv:2611.07554](https://arxiv.org/abs/2611.07554)): the retrieval-level run on its real scenarios is done; measuring unsafe *actions* needs its API-key harness.
+- **Memory Trap agent level on more models**, and with the paper's own harness (native tool use, LLM judge).
 - **Real poisoning data**: the poisoning paper's corpus is LLM-generated and unpublished; poisoning and forget are still measured on synthetic packs.
 - **Mem0 and Graphiti baselines.**
 - **Push to Aura.** Timestamps are stored as strings and embeddings can be stripped, to avoid the known push issues ([#1070](https://github.com/relatedb/relate/issues/1070), [#1071](https://github.com/relatedb/relate/issues/1071)); untested.
