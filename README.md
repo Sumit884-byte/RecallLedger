@@ -47,7 +47,7 @@ withheld
 - "A similarity retriever cannot prefer the current version, because every version matches the entity the query
   names" ([StaleBench, arXiv:2611.19752](https://arxiv.org/abs/2611.19752)).
 
-**Demo video (1:59):** https://youtu.be/NOEVheUvmNk
+**Demo video (2:00):** https://youtu.be/SH2G1I-qAoc
 
 ## Quick start
 
@@ -246,7 +246,7 @@ A store records the embedder that wrote it and refuses to open with a different 
 ```
 recall_ledger/   core.py (Ledger) · queries.py (all Cypher) · policies.py · receipts.py
                  embed.py · cli.py · mcp_server.py · viz.py
-demo/            ledger.rl (committed store) · build_demo.py · walkthrough.sh
+demo/            ledger.rl (committed store) · build_demo.py · walkthrough.sh · load_into_neo4j.py
 eval/            stalebench_eval.py · memtrap_eval.py (real data, in eval/external/) · STALEBENCH.md · MEMTRAP.md
                  packs.py · scenarios/*.json · run_eval.py · RESULTS.md (synthetic governance pack)
                  agent_memtrap.py · AGENT_MEMTRAP.md · agent_runs/ (agent-level Memory Trap, open models)
@@ -274,7 +274,7 @@ with a benchmark that includes ablations.
 - **Memory Trap agent level on more models**, and with the paper's own harness (native tool use, LLM judge).
 - **Real poisoning data**: the poisoning paper's corpus is LLM-generated and unpublished; poisoning and forget are still measured on synthetic packs.
 - **Mem0 and Graphiti baselines.**
-- **Push to Aura.** Timestamps are stored as strings and embeddings can be stripped, to avoid the known push issues ([#1070](https://github.com/relatedb/relate/issues/1070), [#1071](https://github.com/relatedb/relate/issues/1071)); untested.
+- **Vector recall in Neo4j.** `python demo/load_into_neo4j.py` copies a store into Neo4j (tested on Aura Free: all 49 nodes and 64 relationships, and the cascade-forget query returns the same 8 memories as in Relate). Embeddings are not copied, so only the graph queries run there.
 - **Clean-clone test on Ubuntu 24.04.** Developed and tested on macOS arm64 only.
 
 ## Built with
